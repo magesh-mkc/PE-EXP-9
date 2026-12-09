@@ -86,7 +86,7 @@ AI video and image generation models interpret natural language prompts by mappi
 
 **Generated Output:**
 
-> [https://github.com/user-attachments/assets/d10d37da-12f1-44a6-883c-376b9eccafe1]
+> https://github.com/user-attachments/assets/d10d37da-12f1-44a6-883c-376b9eccafe1
 
 **Observation:**
 
