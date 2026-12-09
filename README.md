@@ -86,7 +86,7 @@ AI video and image generation models interpret natural language prompts by mappi
 
 **Generated Output:**
 
-`<!-- Replace with your image/GIF or video link: ![Style-Driven Prompt Output](./outputs/prompt3.gif) -->`
+> https://github.com/user-attachments/assets/d10d37da-12f1-44a6-883c-376b9eccafe1
 
 **Observation:**
 
